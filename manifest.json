@@ -1,4 +1,4 @@
 {
-  "version": 1,
-  "database": "Fruits.db"
+  "database" : "Fruits.db",
+  "version" : 2
 }
