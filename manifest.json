@@ -1,8 +1,9 @@
 {
   "artwork" : {
+    "pear" : "artwork\/pear.png",
     "star_fruit" : "artwork\/star_fruit.png"
   },
-  "artworkVersion" : 1,
+  "artworkVersion" : 2,
   "database" : "Fruits.db",
   "version" : 18
 }
